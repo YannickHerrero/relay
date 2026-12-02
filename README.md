@@ -227,6 +227,8 @@ Set shell = CreateObject("WScript.Shell")
 shell.Run "wsl.exe -d Debian --exec /bin/sleep infinity", 0, False
 ```
 
+Under [Illium](https://github.com/YannickHerrero/illium), the same command goes in `illium.toml` instead: `startup = ["wsl.exe -d Debian --exec /bin/sleep infinity"]`.
+
 ## Credits
 
 - The terminal core, agent detection rules and integrations follow [herdr](https://github.com/herdrdev/herdr) (Apache-2.0). `src/detect/manifests/*.toml` are copied from it; `src/integration/relay-agent-state.ts` is adapted from its pi extension.
